@@ -1,0 +1,157 @@
+# ==============================================================================
+# Flutter / Dart - Gitignore
+# Aplicación: Gestión de Activos TI
+# ==============================================================================
+
+# --- Build artifacts (2.4GB+) ---
+build/
+.futter_tool_state
+
+# --- Dart tooling (100MB+) ---
+.dart_tool/
+.pub-cache/
+.pub/
+package_config.json
+
+# --- Flutter plugins & generated ---
+.flutter-plugins
+.flutter-plugins-dependencies
+**/GeneratedPluginRegistrant.java
+**/generated_plugin_registrant.h
+**/generated_plugin_registrant.m
+**/flutter_export_environment.sh
+
+# --- Coverage & analysis ---
+coverage/
+*.lcov
+
+# --- IDE & Editor ---
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.code-workspace
+
+# --- OS files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Misc temporal ---
+*.class
+*.log
+*.pyc
+.atom/
+.build/
+.buildlog/
+.history/
+.svn/
+.swiftpm/
+migrate_working_dir/
+.sync.ffs_db
+
+# --- Symbolication & obfuscation ---
+app.*.symbols
+app.*.map.json
+*.map
+*.symbols
+
+# --- Android specific ---
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/app/build/
+android/build/
+android/.cxx/
+android/local.properties
+android/gestion_activos_app_android.iml
+android/**/GeneratedPluginRegistrant.java
+**/*.keystore
+**/*.jks
+key.properties
+.gradle/
+
+# Gradle wrapper jar (se descarga automáticamente)
+android/gradle/wrapper/gradle-wrapper.jar
+# Gradle scripts (se regeneran)
+android/gradlew
+android/gradlew.bat
+
+# --- iOS specific ---
+ios/Pods/
+ios/.symlinks/
+ios/**/DerivedData/
+ios/**/dgph
+ios/**/.generated/
+ios/Flutter/ephemeral/
+ios/Flutter/App.framework/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+ios/ServiceDefinitions.json
+ios/**/*.mode1v3
+ios/**/*.mode2v3
+ios/**/*.moved-aside
+ios/**/*.pbxuser
+ios/**/*.perspectivev3
+ios/**/*sync/
+ios/.vagrant/
+ios/.sconsign.dblite
+ios/.tags*
+ios/xcuserdata/
+ios/profile
+
+# --- Web (if ever built) ---
+web/favicon.png
+
+# --- Windows specific ---
+windows/flutter/generated_plugin_registrant.cc
+windows/flutter/generated_plugin_registrant.h
+windows/flutter/generated_plugins.cmake
+
+# --- Linux specific ---
+linux/flutter/generated_plugin_registrant.cc
+linux/flutter/generated_plugin_registrant.h
+linux/flutter/generated_plugins.cmake
+
+# --- macOS specific ---
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/ephemeral/
+
+# --- Secrets (nunca committear) ---
+.env
+.env.*
+*.pem
+*.p12
+*.mobileprovision
+GoogleService-Info.plist
+google-services.json
+
+# --- Database local (datos de desarrollo) ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Test artifacts ---
+test/.test_coverage.dart
+test_driver/
+integration_test/.ignore_coverage/
